@@ -1,17 +1,17 @@
 ## Hi, I'm Sif 👋
 
-Frontend developer from Tlemcen, Algeria.  
+MERN-stack developer.
 Currently expanding into backend and machine learning to build solid enterprise applications.
 
 **Open to work**
 
 ### 🔭 Currently Learning
-- **Node.js**, **Express.js** & **MongoDB**
-- Backend fundamentals and core ML concepts
+- **PostgresSQL**
+- Cloud, databases and core ML concepts
 
 ### 🛠️ Tech Stack
 
-![Skills](https://skillicons.dev/icons?i=html,css,js,react,redux,tailwind,nextjs,nodejs,express,mongodb,python,figma)
+![Skills](https://skillicons.dev/icons?i=html,css,js,react,redux,tailwind,nodejs,express,mongodb,python,figma)
 
 **Also using:** React Native · Penpot · Webflow
 
