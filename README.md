@@ -1,7 +1,7 @@
 ## Hi, I'm Sif 👋
 
 full-stack developer.
-Currently expanding into backend and machine learning to build solid enterprise applications.
+Currently expanding into machine learning to build solid enterprise applications powered by AI.
 
 **Open to work**
 
